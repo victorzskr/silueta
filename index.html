@@ -1,13 +1,82 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Silueta — Quita el fondo de tus fotos con IA, gratis y privado</title>
+    <meta
+      name="description"
+      content="Silueta quita el fondo de tus fotos con inteligencia artificial directamente en tu navegador: gratis, sin registro y 100% privado. Tus imágenes nunca salen de tu dispositivo."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f7f5f2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f0e12" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://victorzskr.github.io/silueta/" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Silueta" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:url" content="https://victorzskr.github.io/silueta/" />
+    <meta property="og:title" content="Silueta — Quita el fondo de tus fotos con IA, gratis y privado" />
+    <meta
+      property="og:description"
+      content="Quita el fondo de tus fotos con IA — gratis y 100% privado. Todo ocurre en tu navegador."
+    />
+    <meta property="og:image" content="https://victorzskr.github.io/silueta/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Silueta: quita el fondo de tus fotos con IA, gratis y 100% privado" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Silueta — Quita el fondo de tus fotos con IA" />
+    <meta
+      name="twitter:description"
+      content="Quita el fondo de tus fotos con IA — gratis y 100% privado. Todo ocurre en tu navegador."
+    />
+    <meta name="twitter:image" content="https://victorzskr.github.io/silueta/og-image.png" />
+
+    <!-- Icons -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>2026-12-16-vale-quiero-que-lances-tres-dabda278</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Fonts: Fraunces (display) + Inter (UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply the saved theme before first paint (key: silueta-theme = 'light' | 'dark'; absent = system) -->
+    <script>
+      try {
+        var t = localStorage.getItem('silueta-theme')
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t
+      } catch (e) {}
+    </script>
+
+    <!-- Critical CSS: avoids a white/black flash before the bundle loads -->
+    <style>
+      html { background: #f7f5f2; color-scheme: light dark; }
+      body { margin: 0; background: #f7f5f2; color: #17151a; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+      @media (prefers-color-scheme: dark) {
+        html:not([data-theme='light']), html:not([data-theme='light']) body { background: #0f0e12; color: #f3f1f5; }
+      }
+      html[data-theme='dark'], html[data-theme='dark'] body { background: #0f0e12; color: #f3f1f5; }
+      html[data-theme='light'], html[data-theme='light'] body { background: #f7f5f2; color: #17151a; }
+      noscript p { max-width: 36rem; margin: 20vh auto; padding: 0 1.5rem; font-size: 1.125rem; line-height: 1.5; text-align: center; }
+    </style>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <p>
+        <strong>Silueta necesita JavaScript.</strong><br />
+        Actívalo en tu navegador para quitar el fondo de tus fotos directamente en tu dispositivo, sin subir nada a ningún servidor.
+      </p>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

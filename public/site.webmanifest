@@ -1,0 +1,16 @@
+{
+  "name": "Silueta — Quita el fondo de tus fotos",
+  "short_name": "Silueta",
+  "description": "Quita el fondo de tus fotos con IA, gratis y 100% privado. Todo se procesa en tu navegador.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f2",
+  "theme_color": "#6d4aff",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
